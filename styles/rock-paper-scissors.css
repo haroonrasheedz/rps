@@ -1,0 +1,76 @@
+body {
+  background-color: rgb(146, 140, 140);
+  color: white;
+  font-family: arial;
+}
+
+.title {
+  font-size: 50px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  font-weight: bold;
+  text-align: center;
+}
+
+.move-icon {
+  height: 80px;
+}
+
+.move-button {
+  background-color: white;
+  border: 3px solid white;
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  margin-right: 40px;
+  cursor: pointer;
+}
+
+.result {
+  font-size: 40px;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.score {
+  margin-top: 60px;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.reset-score-button,
+.auto-play-button {
+  background-color: rgb(16, 157, 37);
+  color: white;
+  border-radius: 15px;
+  border: none;
+  font-size: 25px;
+  font-weight: bold;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.move-result {
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.result_buttons {
+  text-align: center;
+}
+
+.emojis {
+  text-align: center;
+}
+
+.container {
+  background-color: rgb(11, 39, 48);
+  position: relative;
+  width: 800px;
+  height: 800px;
+  margin: 100px auto;
+}
